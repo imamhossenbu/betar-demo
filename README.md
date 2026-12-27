@@ -13,7 +13,7 @@
 <img src="https://img.shields.io/badge/React%20Router-CA4245?style=flat-square&logo=reactrouter&logoColor=white" alt="React Router">
 <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" alt="Vite">
 
-<a href="https://betar-demo.vercel.app"><b>Live site</b></a> &nbsp;·&nbsp; <a href="https://github.com/imamhossenbu/betar-server"><b>betar-server</b></a>
+<a href="https://github.com/imamhossenbu/betar-server"><b>betar-server</b></a>
 
 </div>
 
